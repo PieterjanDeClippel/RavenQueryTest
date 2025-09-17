@@ -1,0 +1,11 @@
+﻿public class User
+{
+    public string? Id { get; set; }
+    public string? Name { get; set; }
+    public string? Password { get; set; }
+
+    /// <summary>
+    /// Unregistered, Pending, WaitingEmailConfirmation, Registered
+    /// </summary>
+    public string Status { get; set; } = "Unregistered";
+}
